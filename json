@@ -1,0 +1,12 @@
+{
+  "name": "btc-mean-reversion-bot",
+  "version": "1.0.0",
+  "description": "Small-capital BTC mean-reversion trading bot for Bybit spot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
